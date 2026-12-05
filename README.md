@@ -1,6 +1,6 @@
 # 💰 Smart Expense Tracker
 
-Ever wondered where your money goes by the end of the month? This project was built to make tracking everyday expenses a little easier.
+Ever wondered where your money goes by the end of the month? I built this project to make tracking everyday expenses a little easier.
 
 **Smart Expense Tracker** is a Python-based application that lets users record their expenses, organize them into categories and keep track of their spending through a simple command-line interface.
 
